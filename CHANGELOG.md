@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.2](https://github.com/vvojtisek/dice_roller/compare/v1.2.1...v1.2.2) (2026-12-28)
+
+
+### Bug Fixes
+
+* **build:** restore Compose and Kotlin compatibility with Android SDK 37 and CodeQL ([#57](https://github.com/vvojtisek/dice_roller/issues/57)) ([55fa032](https://github.com/vvojtisek/dice_roller/commit/55fa032aaee3fb267993d4bc7f865192093512fa))
+
 ## [1.2.1](https://github.com/vvojtisek/dice_roller/compare/v1.2.0...v1.2.1) (2026-11-12)
 
 
